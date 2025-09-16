@@ -1,0 +1,46 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(14, 0, 0);
+    color: white;
+    text-align: justify;
+    margin: 40px 270px;
+}
+h1{
+
+    font-size: 45px;
+}
+
+.front-link a{
+    color: white;
+    padding: 10px 20px;
+    border: solid;
+    border-radius: 20px;
+    text-decoration: none;
+    margin: 10px 20px;
+}
+.middle-link a{
+    color: white;
+    font-size: 35px;
+    text-decoration: none;
+    margin: 0px;
+    
+}
+p{
+    color: white;
+    font-size: 20px;
+}
+a{
+    color: yellow;
+    text-decoration: none;
+}
+.last-link a{
+    color: white;
+    text-align: center;
+}
+
+
+
